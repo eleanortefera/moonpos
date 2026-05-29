@@ -6,7 +6,7 @@ An advanced, Electron-based Point of Sale (POS) system designed for high-volume 
 ![Electron](https://img.shields.io/badge/Electron-blue)
 ![React](https://img.shields.io/badge/React-18-cyan)
 
-## 📋 Demo Credentials
+## Demo Credentials
 
 > **Note:** All user accounts and information are for testing purposes only.
 
@@ -18,7 +18,7 @@ An advanced, Electron-based Point of Sale (POS) system designed for high-volume 
 | **Waiter 2**    | `1111` |
 | **Waiter 3**    | `3333` |
 
-## 🛠️ Installation
+## Installation
 
 1. **Clone the repository**
 
@@ -31,7 +31,7 @@ cd moonpos
 
 Download and install the Moon POS Desktop App (.exe) on your system.
 
-## 📱 Usage Guide
+## Usage Guide
 
 ### For Waiters
 
@@ -53,7 +53,7 @@ Download and install the Moon POS Desktop App (.exe) on your system.
 
 The MIT License (MIT).
 
-## 👨‍💻 Developer
+## Developer
 
 **Developer:** Eleanor Tefera
 **Portfolio:** [https://elcreates.com](https://elcreates.com)
